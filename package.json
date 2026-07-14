@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "dependencies": {
+    "zeromq": "^6.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "client": "node src/client.ts",
+    "broker": "node src/broker.ts",
+    "worker": "node src/worker.ts",
+    "crdts" : "node src/crdts.ts"
+  }
+}

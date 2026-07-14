@@ -1,0 +1,23 @@
+Load Balancing (Consistent Hashing Ring)
+broker.ts:findNext():lines 162-169
+broker.ts:dispatch():lines 58-75
+
+Request Dispatching & Queueing Strategy
+broker.ts:dispatch():lines 41-79
+broker.ts:run():lines 134-148
+
+Worker Discovery & Registration
+broker.ts:dispatch():lines 87-105
+worker.ts:run():lines 127-130
+
+Data Persistence & Serialization
+worker.ts:saveCloudState():lines 98-104
+worker.ts:toDataLike():lines 46-63
+worker.ts:listToDataLike():lines 74-92
+
+CRDT Synchronization (Merge Logic) 
+worker.ts:run():lines 140-158
+
+Data Retrieval (Hash-based Lookup)
+worker.ts:run():lines 160-174
+worker.ts:generateSha256Hash():lines 110-114
